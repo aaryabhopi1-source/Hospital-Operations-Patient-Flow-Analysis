@@ -39,3 +39,17 @@ Aarya Bhopi
 
 ## Project Type
 Independent Power BI Portfolio Project
+
+## Dashboard Preview
+
+### 1. Hospital Overview
+![Hospital Overview](Hospital_Overview.png)
+
+### 2. Patient Flow Analysis
+![Patient Flow Analysis](Patient_Flow_Analysis.png)
+
+### 3. Satisfaction Analysis
+![Satisfaction Analysis](Satisfaction_Analysis.png)
+
+### 4. Encounter Detail
+![Encounter Detail](Encounter_Detail.png)
