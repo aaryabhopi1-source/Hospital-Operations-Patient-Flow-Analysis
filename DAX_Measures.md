@@ -51,6 +51,7 @@ CALCULATE(
 )
 ```
 
+
 ## 8. Total Encounters
 ```dax
 Total Encounters =
